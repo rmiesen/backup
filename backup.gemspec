@@ -30,7 +30,7 @@ Gem::Specification.new do |gem|
   gem.add_dependency "thor", "~> 0.18", ">= 0.18.1"
   gem.add_dependency "open4", "1.3.0"
   gem.add_dependency "fog", "~> 1.42"
-  gem.add_dependency "excon", "~> 0.71"
+  gem.add_dependency "excon", ">= 0.71", "< 2.0"
   gem.add_dependency "unf", "0.1.3" # for fog/AWS
   gem.add_dependency "dropbox-sdk", "1.6.5"
   gem.add_dependency "net-ssh", "5.2.0"
@@ -48,7 +48,7 @@ Gem::Specification.new do |gem|
   gem.add_dependency "qiniu", "~> 6.5"
   gem.add_dependency "nokogiri", "~> 1.10", ">= 1.10.9"
 
-  gem.add_development_dependency "rubocop", "0.48.1"
+  gem.add_development_dependency "rubocop", "0.81.0"
   gem.add_development_dependency "rake"
   gem.add_development_dependency "rspec", "3.8.0"
   gem.add_development_dependency "timecop", "0.9.4"
